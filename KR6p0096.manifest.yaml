@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6p0096/v1
 canonical_location: https://kanripo.org/bkk/KR6p0096/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 角虎集
   identifiers:
@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6p0096_000.yaml, hash: 'sha256:08ee440b292ed8e75cb710323b8e98aaac079d53b5fa7567af8b79550c9bc6e0'}
-  - {seq: 1, filename: KR6p0096_001.yaml, hash: 'sha256:37d0bef4baefb7b37d5109fb985b1e8760a606f1a690003b6713615204aa09cf'}
-  - {seq: 2, filename: KR6p0096_002.yaml, hash: 'sha256:9292fce2532c5a63087242f0868439db1e1916e1084dfa615e603c44c92f227f'}
+  - {seq: 0, filename: KR6p0096_000.yaml, hash: 'sha256:105eb93794da79b1ea07d23febbff7122e25ee4d15f2e8f05a412632ef5de867'}
+  - {seq: 1, filename: KR6p0096_001.yaml, hash: 'sha256:af790e7f69146b7b1c1ecaed7b7ad2c95c37fd7f807e7f6edbdb12142c661c22'}
+  - {seq: 2, filename: KR6p0096_002.yaml, hash: 'sha256:72bdbb0cb93254161cd9c2533a335c4006777667d909c20ef572874c0a332c67'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0096_000.markers.yaml, hash: 'sha256:fdb65a6ed59d8db9c02af526b7cb2ae9c6f47b806ae6bc52bc5fa7a3056c1c4c'}
-  - {seq: 1, role: markers, filename: assets/KR6p0096_001.markers.yaml, hash: 'sha256:5ca36e685eeb85a1f07e1b506da153345c3192a80b2a863041858c2af4556d43'}
-  - {seq: 2, role: markers, filename: assets/KR6p0096_002.markers.yaml, hash: 'sha256:83adc9076815591028df4121aefe4e4109b8b34fd407438fae8d702e0e88a10a'}
+  - {seq: 0, role: markers, filename: assets/KR6p0096_000.markers.yaml, hash: 'sha256:29c2aab35f2cbab3a320c0a9d7d541129260179588054b86b193f6e0e1dcf864'}
+  - {seq: 1, role: markers, filename: assets/KR6p0096_001.markers.yaml, hash: 'sha256:f2196863fd746ff876bbc9c82bf2af7d48eaa897b1e927948c3fc002ee095524'}
+  - {seq: 2, role: markers, filename: assets/KR6p0096_002.markers.yaml, hash: 'sha256:c056f774ecc36ed3a1d045bbbe7fb252159b10aa93499ea2a8e95a07d6a5bcd5'}
 table_of_contents:
 - ref:
     seq: 0
@@ -979,4 +979,7 @@ table_of_contents:
   label: No. 1177-B 起念佛七儀式(附)
   type: mulu
   level: 1
-hash: sha256:1e43f4b17258a409c22e021ee52ffa3fd46448aff55784f5b6ce7767190c7f53
+hash: sha256:0d980bd356026e2062241caa99ca09db24857dd3c7b2b60053d58ee49a285087
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
