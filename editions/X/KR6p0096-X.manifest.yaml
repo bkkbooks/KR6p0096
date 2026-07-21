@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6p0096_000-X.yaml, hash: 'sha256:08ee440b292ed8e75cb710323b8e98aaac079d53b5fa7567af8b79550c9bc6e0'}
+  - {seq: 0, filename: KR6p0096_000-X.yaml, hash: 'sha256:0c9579bcb56659042b78ad5601a5680aab1e741bf96aabdf1ecb14ef870505bd'}
   - {seq: 1, filename: KR6p0096_001-X.yaml, hash: 'sha256:37d0bef4baefb7b37d5109fb985b1e8760a606f1a690003b6713615204aa09cf'}
   - {seq: 2, filename: KR6p0096_002-X.yaml, hash: 'sha256:9292fce2532c5a63087242f0868439db1e1916e1084dfa615e603c44c92f227f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0096_000-X.markers.yaml, hash: 'sha256:d208c44798de700649b98283a95fe5a7cd8e739ba5a931d31e7e604b7f5c3238'}
+  - {seq: 0, role: markers, filename: assets/KR6p0096_000-X.markers.yaml, hash: 'sha256:09485eddc3605ec195f0ec7cc1fac3cd383ce4ef7b3c461acde4486671b49b0f'}
   - {seq: 1, role: markers, filename: assets/KR6p0096_001-X.markers.yaml, hash: 'sha256:82e5f7671067e59d40e7f81961436435061cbd756029bc33f37b0e1bb1d50bd7'}
   - {seq: 2, role: markers, filename: assets/KR6p0096_002-X.markers.yaml, hash: 'sha256:02f39c776e7265cca076d2ad811e37d8f3f417e765202335013619c9c8d8e9c4'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0096_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1177-A 選刻角虎集小序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0096_X_000-mulu-2
     span:
-    - front
+    - body
     - 722
     - 722
   label: 角虎集目次
@@ -977,4 +977,4 @@ table_of_contents:
   label: No. 1177-B 起念佛七儀式(附)
   type: mulu
   level: 1
-hash: sha256:a91d9a21c640f4331c03fc2f77d532080c47c7e7a4adb26b781fa022bf8a188d
+hash: sha256:b441c2b75e7316a3e061bc67d230e8ed247bc4201d57ad862c64bd05fc6b3a96
